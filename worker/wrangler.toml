@@ -1,0 +1,4 @@
+name = "endless-shooter-api"
+main = "index.js"
+compatibility_date = "2026-01-01"
+kv_namespaces = [{ binding = "LB", id = "PUT_YOUR_KV_ID_HERE" }]
