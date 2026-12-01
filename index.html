@@ -1,33 +1,116 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Endless Shooter</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Endless Shooter | Free Browser Game by K.G. ZENON - ZENON Games</title>
+<meta name="description" content="Endless Shooter is a free browser shooting game by K.G. ZENON (ZENON Games). Fight endless armies as a bold stickman, throw bombs, unlock artifact gun skins and climb the leaderboard. Play instantly, no download.">
+<meta name="keywords" content="K.G.ZENON games, K.G. ZENON, KG ZENON, ZENON games, Zenon games, Endless Shooter, endless shooter game, free browser shooter, stickman shooter, survival shooting game, online shooting game, leaderboard shooter">
+<meta name="author" content="K.G. ZENON">
+<meta name="publisher" content="ZENON Games">
+<meta name="application-name" content="Endless Shooter">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#0b1220">
+<!-- Google Search Console: paste your verification tag here (or verify with the HTML file / DNS method instead) -->
+<!-- <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE"> -->
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/endless-shooter/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZENON Games">
+<meta property="og:title" content="Endless Shooter - Free Browser Game by K.G. ZENON">
+<meta property="og:description" content="Survive the endless army. Throw bombs, unlock artifact gun skins with special powers and top the leaderboard. A ZENON Games production.">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/endless-shooter/">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/endless-shooter/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Endless Shooter by K.G. ZENON - ZENON Games">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Endless Shooter | ZENON Games">
+<meta name="twitter:description" content="Free browser shooter by K.G. ZENON. Endless enemies, artifact gun skins, bombs and a global leaderboard.">
+<meta name="twitter:image" content="https://YOUR-USERNAME.github.io/endless-shooter/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://YOUR-USERNAME.github.io/endless-shooter/#website","url":"https://YOUR-USERNAME.github.io/endless-shooter/","name":"ZENON Games","alternateName":["Zenon Games","K.G. ZENON Games","K.G.ZENON games"],"inLanguage":"en"},
+{"@type":"Organization","@id":"https://YOUR-USERNAME.github.io/endless-shooter/#org","name":"ZENON Games","alternateName":"Zenon Games","url":"https://YOUR-USERNAME.github.io/endless-shooter/","founder":{"@type":"Person","name":"K.G. ZENON","alternateName":["KG ZENON","K.G.ZENON"]}},
+{"@type":"VideoGame","@id":"https://YOUR-USERNAME.github.io/endless-shooter/#game","name":"Endless Shooter","alternateName":["Endless Shooter Game","ZENON Endless Shooter"],"url":"https://YOUR-USERNAME.github.io/endless-shooter/","description":"Free browser shooting game. Fight an endless army as a bold stickman, throw bombs, unlock artifact gun skins with special powers and compete on the leaderboard.","genre":["Shooter","Action","Survival"],"gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","inLanguage":"en","image":"https://YOUR-USERNAME.github.io/endless-shooter/og-image.png","author":{"@type":"Person","name":"K.G. ZENON"},"publisher":{"@id":"https://YOUR-USERNAME.github.io/endless-shooter/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"}}
+]}
+</script>
+<noscript><style>.scr{display:none!important}</style></noscript>
 <style>
 html,body{margin:0;height:100%;background:#111;overflow:hidden;font-family:system-ui,sans-serif;color:#fff;touch-action:none;user-select:none;-webkit-user-select:none}
 canvas{display:block}
 .scr{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;background:#000b;text-align:center;animation:fi .4s}
-@keyframes fi{from{opacity:0;transform:scale(.97)}}
+#home{justify-content:space-between;align-items:stretch;background:linear-gradient(#000c,#0000 26%,#0000 60%,#000b)}
+@keyframes fi{from{opacity:0;transform:scale(.98)}}
 @keyframes fl{50%{transform:translateY(-8px)}}
-@keyframes pu{50%{transform:scale(1.08);box-shadow:0 0 30px #fc3}}
-h1{font-size:clamp(34px,10vw,70px);line-height:1;margin:0 0 14px;background:linear-gradient(#fff,#fc3 55%,#f62);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #500);animation:fl 3s ease-in-out infinite}
-h2{margin:0 0 8px}
-.tap{font-size:26px;font-weight:800;padding:14px 40px;border-radius:40px;background:#fc3;color:#222;animation:pu 1.2s infinite;margin:12px}
-button{font-size:16px;padding:10px 16px;margin:4px;border:0;border-radius:10px;background:#2b3240;color:#fff;font-weight:600}
-button:active{transform:scale(.95)}
+@keyframes pu{50%{transform:scale(1.07);box-shadow:0 0 34px #fc3}}
+@keyframes sh{from{background-position:-200% 0}to{background-position:200% 0}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+h1{font-size:clamp(36px,10vw,72px);line-height:1;margin:0 0 8px;background:linear-gradient(#fff,#fc3 55%,#f62);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 #500);animation:fl 3s ease-in-out infinite}
+h2{margin:0;font-size:20px;flex:1;text-align:center}h3{margin:14px 0 4px;font-size:15px;opacity:.9}
+button{font-size:15px;padding:10px 16px;margin:4px;border:0;border-radius:12px;background:#2b3240;color:#fff;font-weight:700}
+button:active{transform:scale(.94)}
 input{font-size:16px;padding:9px 14px;border-radius:10px;border:0;text-align:center}
-.row{display:flex;flex-wrap:wrap;justify-content:center;max-width:94vw}
-.box{background:#1b1f27;border-radius:14px;padding:14px;width:min(92vw,540px);max-height:82vh;overflow:auto;text-align:left}
-.card{display:inline-block;vertical-align:top;border:2px solid #444;border-radius:10px;padding:8px;margin:4px;width:92px;text-align:center;font-size:12px}
-.card.sel{outline:3px solid #fff}.card.lock{opacity:.4}
-.rw{display:flex;justify-content:space-between;gap:8px;padding:6px 4px;border-bottom:1px solid #333;font-size:14px}
-.big{font-size:54px;font-weight:800;color:#fc3}
-#btns{position:fixed;right:10px;bottom:10px;display:none;flex-direction:column-reverse;gap:8px}
-#btns button{width:60px;height:60px;border-radius:50%;background:#fc3d;color:#222;font-size:13px;font-weight:800;margin:0}
-#pause{position:fixed;top:8px;right:8px;display:none;width:44px;height:44px;border-radius:50%;margin:0;padding:0}
+.top{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.grow{flex:1}
+.chip{display:flex;align-items:center;gap:10px;background:#0b1220d0;border:1px solid #fff3;border-radius:40px;padding:5px 18px 5px 5px;text-align:left}
+.chip canvas{border-radius:50%;border:2px solid #fc3;width:48px;height:48px}
+.pn{font-weight:800;font-size:15px}.pl{font-size:11px;opacity:.7}
+.xp{height:6px;background:#fff2;border-radius:4px;margin-top:4px;width:100px}.xp i{display:block;height:100%;width:0;background:linear-gradient(90deg,#fc3,#f72);border-radius:4px}
+.pill{display:flex;align-items:center;gap:8px;background:#0b1220d0;border:1px solid #66e0ff66;border-radius:30px;padding:5px 5px 5px 14px;font-weight:800;color:#8ff}
+.pill button{margin:0;width:28px;height:28px;border-radius:50%;padding:0;background:#fc3;color:#222;font-size:18px}
+.ic{width:42px;height:42px;border-radius:50%;padding:0;margin:0;background:#0b1220d0;border:1px solid #fff3;font-size:18px}
+.mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.sub{letter-spacing:4px;font-size:12px;opacity:.8}
+.tap{font-size:26px;font-weight:800;padding:14px 44px;border-radius:40px;background:linear-gradient(#ffd84a,#f59e0b);color:#222;animation:pu 1.3s infinite;margin-top:14px;box-shadow:0 5px 0 #92400e}
+#best{font-size:13px;opacity:.8}
+.nav{display:flex;justify-content:center;gap:8px;padding:14px 8px 4px}.credit{font-size:11px;opacity:.6;padding:0 0 18px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nb{width:64px;height:76px;margin:0;padding:4px;border-radius:16px;background:linear-gradient(#3a4660,#202838);border:1px solid #fff3;font-size:9px;letter-spacing:.5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.nb i{font-style:normal;font-size:26px}
+.box{background:#161a22;border-radius:16px;width:min(96vw,720px);max-height:92vh;overflow:auto;text-align:left;padding:0 0 14px}
+.ph{display:flex;align-items:center;gap:8px;padding:10px 12px;position:sticky;top:0;background:#161a22;z-index:2;border-bottom:1px solid #fff2}
+.ph .back{margin:0;width:40px;height:40px;border-radius:50%;padding:0;font-size:22px;background:#2b3240}
+.ph .pill{font-size:13px;padding:6px 12px}
+.pc{padding:8px 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.item{border:2px solid #444;border-radius:14px;padding:10px;text-align:center;background:linear-gradient(#232a38,#171b25);display:flex;flex-direction:column;gap:5px;align-items:center;animation:pop .35s}
+.item.sel{box-shadow:0 0 0 3px #fff inset}.item.lock{opacity:.45}
+.item .ico{font-size:40px;line-height:1;width:64px;height:64px;display:flex;align-items:center;justify-content:center;border-radius:50%}
+.sm{font-size:11px;opacity:.75}.rar{font-size:10px;font-weight:800;letter-spacing:1px}.own{font-size:11px;color:#8f8}
+.price{margin:2px 0 0;padding:8px 10px;font-size:13px;background:linear-gradient(#22c55e,#15803d);width:100%}
+.price.no{background:#444;color:#f99}
+.feat{border-radius:14px;padding:12px 16px;margin-bottom:10px;background:linear-gradient(110deg,#4c1d95,#be185d 40%,#f59e0b 60%,#4c1d95);background-size:200% 100%;animation:sh 4s linear infinite;display:flex;justify-content:space-between;align-items:center;font-size:15px}
+.ftl{font-size:10px;letter-spacing:2px;font-weight:800;background:#000a;padding:3px 8px;border-radius:8px}
+.tabs{display:flex;gap:8px;margin:6px 0 10px}.tabs button{flex:1;margin:0;background:#232a38}.tabs button.on{background:linear-gradient(#ffd84a,#f59e0b);color:#222}
+.note{font-size:12px;opacity:.7;margin:6px 0}
+.rw{display:flex;justify-content:space-between;gap:8px;padding:8px 4px;border-bottom:1px solid #fff2;font-size:14px}.rw.top{background:#fc31}.rw.done{opacity:.9}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.ov{background:#161a22;border:1px solid #fff3;border-radius:20px;padding:22px 26px;width:min(92vw,420px);animation:pop .5s}
+.ovt{letter-spacing:4px;font-size:13px;opacity:.7}.big{font-size:60px;font-weight:900;color:#fc3;line-height:1.1}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.st{background:#232a38;border-radius:12px;padding:10px;display:flex;flex-direction:column}.st b{font-size:18px}.st small{opacity:.6;font-size:11px}
+.earn{font-size:24px;font-weight:900;color:#8ff;margin:6px 0 10px}
+.gb{position:absolute;border-radius:50%;border:3px solid #ffffff66;color:#fff;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;margin:0;pointer-events:auto;box-shadow:0 0 18px #0008,inset 0 0 14px #fff3}
+.gb .i{font-size:26px;line-height:1}.gb small{font-size:9px;letter-spacing:1px;opacity:.9}
+#btns{position:fixed;right:0;bottom:0;width:230px;height:230px;display:none;pointer-events:none}
+#throw{right:14px;bottom:14px;width:78px;height:78px;background:radial-gradient(#ff9a3c,#c2410c)}
+#jump{right:102px;bottom:14px;width:68px;height:68px;background:radial-gradient(#5ec8ff,#1565c0)}
+#rapid{right:24px;bottom:104px;width:58px;height:58px;background:radial-gradient(#ff5a5a,#9b1c1c)}
+#swap{right:104px;bottom:92px;width:42px;height:42px;background:radial-gradient(#b48cff,#5b21b6)}
+#swap .i{font-size:18px}
+.cnt{position:absolute;top:-6px;right:-6px;background:#111;border:2px solid #fc3;border-radius:12px;min-width:22px;height:22px;font-size:12px;display:flex;align-items:center;justify-content:center}
+#pause{position:fixed;top:8px;right:8px;display:none;width:44px;height:44px;border-radius:50%;margin:0;padding:0;background:#0b1220d0;border:1px solid #fff4;font-size:16px}
 #toast{position:fixed;top:12%;left:50%;transform:translateX(-50%);background:#fc3;color:#222;font-weight:800;padding:10px 18px;border-radius:24px;opacity:0;transition:opacity .3s;pointer-events:none;z-index:9;white-space:nowrap}
 </style></head><body>
-<canvas id="c"></canvas>
-<div id="btns"><button id="jump">JUMP</button><button id="throw">💣</button><button id="swap">⟳</button><button id="rapid">RAPID</button></div>
+<canvas id="c" aria-label="Endless Shooter game"></canvas>
+<section class="sr"><h2>Endless Shooter - free browser shooting game by K.G. ZENON</h2>
+<p>Endless Shooter is a free online shooter from ZENON Games, created by K.G. ZENON. Play as a bold stickman in an open world, survive endless waves of enemies including chargers, snipers, bombers and bosses, throw grenades, fire bottles and cryo bombs, call in helicopter and armed car support, unlock artifact gun skins with special powers like chain lightning and black holes, collect diamonds and compete for the top spot on the seasonal leaderboard.</p></section>
+<noscript><p>Endless Shooter by K.G. ZENON (ZENON Games) needs JavaScript. Please enable it to play.</p></noscript>
+
+<div id="btns"><button id="jump" class="gb"><span class="i">⬆️</span><small>JUMP</small></button><button id="throw" class="gb"><span class="i" id="tI">💣</span><small>THROW</small><b class="cnt" id="tC">3</b></button><button id="swap" class="gb"><span class="i">🔄</span></button><button id="rapid" class="gb"><span class="i">🔥</span><small>RAPID</small></button></div>
 <button id="pause">⏸</button><div id="toast"></div>
-<div id="home" class="scr"><h1>ENDLESS<br>SHOOTER</h1><input id="name" maxlength="12" placeholder="Your name"><div class="tap">TAP TO PLAY</div><div id="stat"></div>
-<div class="row"><button id="bLb">🏆 Leaderboard</button><button id="bAc">🎖 Achievements</button><button id="bLk">👕 Locker</button><button id="bSh">💣 Shop</button><button id="bSn">🔊 Sound</button></div></div>
+<div id="home" class="scr">
+ <div class="top"><div id="prof" class="chip"><canvas id="av" width="56" height="56"></canvas><div><div id="pn" class="pn"></div><div id="pl" class="pl"></div><div class="xp"><i id="xpb"></i></div></div></div><div class="grow"></div><div class="pill">💎 <b id="gv">0</b><button id="bPlus">+</button></div><button id="bSn" class="ic">🔊</button></div>
+ <div class="mid"><h1>ENDLESS<br>SHOOTER</h1><div class="sub">SURVIVE THE ENDLESS ARMY</div><div class="tap">TAP TO PLAY</div><div id="best"></div></div>
+ <div class="nav"><button id="bSh" class="nb"><i>🛒</i>STORE</button><button id="bAr" class="nb"><i>🔫</i>ARMORY</button><button id="bWr" class="nb"><i>👕</i>WARDROBE</button><button id="bAc" class="nb"><i>🎖</i>QUESTS</button><button id="bLb" class="nb"><i>🏆</i>RANKS</button></div>
+ <div class="credit">© ZENON Games · A game by K.G. ZENON</div>
+</div>
 <div id="panel" class="scr"><div class="box" id="pbox"></div></div>
 <div id="over" class="scr"></div>
 <div id="pz" class="scr"><h1>PAUSED</h1><div class="row"><button id="bRs">Resume</button><button id="bQt">End Run</button></div></div>
