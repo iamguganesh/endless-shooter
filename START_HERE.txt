@@ -1,0 +1,15 @@
+ENDLESS SHOOTER - START HERE
+
+1) PLAY IT NOW
+   Open index.html in your browser. That's it.
+
+2) PUT IT ONLINE (GitHub Pages)
+   Upload everything in this folder EXCEPT the "worker" folder to a GitHub repository.
+   Then: Settings > Pages > Deploy from branch "main".
+
+3) ONLINE LEADERBOARD (optional, do it later)
+   Only the "worker" folder is for Cloudflare. Skip it until you want shared leaderboards.
+   Steps are in README.md. After deploying, paste the Worker URL into config.js.
+
+Files you edit later: config.js (leaderboard URL) and index.html (replace YOUR-USERNAME with your GitHub name).
+Everything else you can leave alone.

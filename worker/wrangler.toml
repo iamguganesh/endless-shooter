@@ -1,4 +1,16 @@
 name = "endless-shooter-api"
 main = "index.js"
-compatibility_date = "2026-01-01"
-kv_namespaces = [{ binding = "LB", id = "PUT_YOUR_KV_ID_HERE" }]
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "endless-shooter"
+database_id = "PUT_YOUR_D1_ID_HERE"      # printed by: wrangler d1 create endless-shooter
+
+[triggers]
+crons = ["0 * * * *"]                    # hourly: closes finished seasons + cleans old tokens
+
+[vars]
+ALLOWED_ORIGIN = "*"                     # later set to your site, e.g. https://YOUR-USERNAME.github.io
+
+# Secret (not stored in this file):  wrangler secret put RUN_SECRET
